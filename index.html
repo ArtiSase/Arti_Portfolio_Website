@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Arti – Java Full Stack Developer Portfolio. Explore projects, skills, and experience in Spring Boot, REST APIs, and more." />
+  <meta property="og:title" content="Arti | Java Full Stack Developer" />
+  <meta property="og:description"
+    content="Professional portfolio of Arti, a Java Full Stack Developer specializing in Spring Boot, REST APIs, and modern web technologies." />
+  <title>Arti | Java Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Arti<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-image-wrap reveal" data-delay="0">
+        <div class="hero-image-ring"></div>
+        <div class="hero-image-ring ring-2"></div>
+        <img src="assets/professionalphoto.jpeg" alt="Arti – Java Full Stack Developer" class="hero-image" id="hero-img" />
+        <div class="hero-badge">
+          <i class="fab fa-java"></i>
+          <span>Java developer</span>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-greeting reveal" data-delay="100">👋 Hello, I'm</p>
+        <h1 class="hero-name reveal" data-delay="200">Arti</h1>
+        <h2 class="hero-role reveal" data-delay="300">
+          <span class="typed-text" id="typed-text"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-bio reveal" data-delay="400">
+          Passionate about building <strong>scalable, high-performance</strong> backend systems
+          and elegant full-stack web applications. Turning complex problems into
+          clean, efficient Java code — one commit at a time.
+        </p>
+        <div class="hero-buttons reveal" data-delay="500">
+          <a href="assets/ArtiLatestResume.pdf" class="btn btn-primary" download>
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="hero-stats reveal" data-delay="600">
+          <div class="stat-item">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">6 </span>
+            <span class="stat-label">month Exp.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </a>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who Am I</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrap reveal" data-delay="100">
+          <div class="about-image-card glass-card">
+            <img src="assets/professionalphoto.jpeg" alt="Arti" class="about-image" />
+            <div class="about-image-overlay">
+              <div class="about-social-icons">
+                <a href="https://github.com/ArtiSase" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+                    class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/arti-sase/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+                    class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:sasearti32@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="about-exp-badge glass-card">
+            <i class="fab fa-java"></i>
+            <div>
+              <strong>6 months Internship</strong>
+              <span>Java Development</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal" data-delay="200">
+          <h3 class="about-subtitle">Java Full Stack Developer</h3>
+          <p class="about-text">
+            I'm <strong>Arti</strong>, a dedicated Java Full Stack Developer with a strong foundation in
+            object-oriented programming and a deep passion for crafting robust, scalable backend solutions.
+            My journey in software development began with a curiosity about how systems work under the hood,
+            which evolved into expertise in the Java ecosystem.
+          </p>
+          <p class="about-text">
+            Specializing in <strong>Spring Boot</strong>, <strong>REST API development</strong>, and
+            <strong>database design</strong>, I thrive in creating enterprise-grade applications that are
+            both performant and maintainable. On the frontend, I bring ideas to life with modern UI
+            technologies including React and vanilla JavaScript.
+          </p>
+          <p class="about-text">
+            I believe great software is not just about writing code — it's about problem-solving,
+            collaboration, and continuously learning. I'm always exploring new frameworks, design
+            patterns, and best practices to stay ahead in this ever-evolving tech landscape.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-user"></i>
+              <div><span>Name</span><strong>Arti</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-code"></i>
+              <div><span>Role</span><strong>Java Developer</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><span>Location</span><strong>Pune ,India</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-circle status-dot"></i>
+              <div><span>Status</span><strong class="available">Looking New Opportunities</strong></div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-handshake"></i> Let's Connect
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">My <span class="accent">Education</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="education-timeline">
+        
+        <!-- B.Sc -->
+        <div class="edu-card glass-card reveal" data-delay="300">
+          <div class="edu-icon">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div class="edu-content">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">Bachelor of Computer Science (B.Sc)</h3>
+                <p class="edu-field">Computer Science</p>
+              </div>
+              <span class="edu-badge">Graduate</span>
+            </div>
+            <div class="edu-meta">
+              <span><i class="fas fa-university"></i> Savitribai Phule Pune University, Pune</span>
+              <span><i class="fas fa-calendar-alt"></i> 2023 – 2025</span>
+            </div>
+            <p class="edu-desc">
+              Strong foundation in programming fundamentals, algorithms, and data structures.
+              Explored core concepts of Object-Oriented Programming in Java, database systems,
+              and web technologies during this undergraduate program.
+            </p>
+            <div class="edu-highlights">
+              <span><i class="fas fa-star"></i> Java</span>
+              <span><i class="fas fa-star"></i> MySQL</span>
+              <span><i class="fas fa-star"></i> Spring Framework</span>
+              <span><i class="fas fa-star"></i> Spring Boot</span>
+              <span><i class="fas fa-star"></i> Spring MVC</span>
+              <span><i class="fas fa-star"></i> Spring Security</span>
+              <span><i class="fas fa-star"></i> Web Technologies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Programming -->
+        <div class="skill-category glass-card reveal" data-delay="0">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon programming">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Java Programming</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-java"></i><span>Java</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="92"></div>
+              </div>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-cube"></i><span>OOP</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="90"></div>
+              </div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-layer-group"></i><span>Collections</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="88"></div>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-exclamation-circle"></i><span>Exception Handling</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-microchip"></i><span>Multithreading</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80"></div>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category glass-card reveal" data-delay="100">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon backend">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-leaf"></i><span>Spring Boot</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="88"></div>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-sitemap"></i><span>Spring MVC</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-plug"></i><span>REST API</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="90"></div>
+              </div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-database"></i><span>Hibernate</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="82"></div>
+              </div>
+              <span class="skill-percent">82%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category glass-card reveal" data-delay="200">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon frontend">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-html5"></i><span>HTML</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="88"></div>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="82"></div>
+              </div>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-js"></i><span>JavaScript</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="78"></div>
+              </div>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-react"></i><span>React</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="72"></div>
+              </div>
+              <span class="skill-percent">72%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category glass-card reveal" data-delay="300">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon database">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-table"></i><span>MySQL</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+          </div>
+          <div class="skill-cat-header" style="margin-top:1.5rem;">
+            <div class="skill-cat-icon tools">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Tools</h3>
+          </div>
+          <div class="tools-badges">
+            <span class="tool-badge"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="tool-badge"><i class="fab fa-github"></i> GitHub</span>
+            <span class="tool-badge"><i class="fas fa-brain"></i> IntelliJ IDEA</span>
+            <span class="tool-badge"><i class="fas fa-code"></i> VS Code</span>
+            <span class="tool-badge"><i class="fas fa-paper-plane"></i> Postman</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE ==================== -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="experience-wrap">
+        <div class="exp-card glass-card reveal" data-delay="100">
+          <div class="exp-left">
+            <div class="exp-company-logo">
+              <i class="fab fa-java"></i>
+            </div>
+            <div class="exp-line"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Java Developer Intern</h3>
+                <p class="exp-company"><i class="fas fa-building"></i> Veracity Software Pvt. Ltd.</p>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-duration"><i class="fas fa-calendar"></i> Nov – 2025 to July - 2026</span>
+                <span class="exp-type">Internship</span>
+              </div>
+            </div>
+            <ul class="exp-bullets">
+              <li>
+                <i class="fas fa-chevron-right"></i>
+                Designed and developed <strong>RESTful APIs</strong> using Spring Boot for a student management
+                platform,
+                reducing data retrieval time by 40% through optimized query design and Hibernate ORM integration.
+              </li>
+              <li>
+                <i class="fas fa-chevron-right"></i>
+                Collaborated with a cross-functional team of 5 to build and deploy a <strong>full-stack employee
+                  management
+                  system</strong>, handling CRUD operations with Spring MVC and MySQL backend, ensuring data integrity
+                and security.
+              </li>
+              <li>
+                <i class="fas fa-chevron-right"></i>
+                Implemented <strong>exception handling and input validation</strong> across multiple microservices,
+                improving system reliability and reducing runtime errors by 35% during production testing phases.
+              </li>
+              <li>
+                <i class="fas fa-chevron-right"></i>
+                Wrote <strong>JUnit test cases</strong> and participated in code reviews, ensuring 85%+ test coverage
+                and adhering to SOLID principles, clean code standards, and Git-based version control workflows.
+              </li>
+              <li>
+                <i class="fas fa-chevron-right"></i>
+                Optimized <strong>database schemas and SQL queries</strong> in MySQL, applying indexing strategies
+                and normalization techniques that improved overall application performance by 30% during load testing.
+              </li>
+            </ul>
+            <div class="exp-tags">
+              <span>Java</span><span>Spring Boot</span><span>REST API</span>
+              <span>MySQL</span><span>Hibernate</span><span>Git Github</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Built</span>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Student Management -->
+        <div class="project-card glass-card reveal" data-delay="0">
+          <div class="project-top">
+            <div class="project-icon sms-icon">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ArtiSase/Student-Management-System-Using-SpringMVC" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Live Demo"
+                title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Student Management System</h3>
+          <p class="project-desc">
+            A full-stack web application to manage student records with CRUD operations,
+            role-based access control, and dynamic dashboards. Features real-time data
+            validation and secure API endpoints.
+          </p>
+          <div class="project-stack">
+            <span><i class="fab fa-java"></i> Java</span>
+            <span><i class="fas fa-leaf"></i> Spring Boot</span>
+            <span><i class="fas fa-database"></i> MySQL</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/ArtiSase/Student-Management-System-Using-SpringMVC" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">
+              <i class="fas fa-rocket"></i> Live Demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: Employee Management -->
+        <div class="project-card glass-card reveal" data-delay="100">
+          <div class="project-top">
+            <div class="project-icon ems-icon">
+              <i class="fas fa-users-cog"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ArtiSase/Ecommerce-App" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Live Demo"
+                title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Ecommerce web Application</h3>
+          <p class="project-desc">
+            A robust REST API-driven system for managing employee data, payroll,
+            and department records. Built with Spring Boot and follows RESTful conventions
+            with complete CRUD operations and Swagger documentation.
+          </p>
+          <div class="project-stack">
+            <span><i class="fas fa-database"></i> Java Language</span>
+            <span><i class="fas fa-leaf"></i> Spring Boot</span>
+            <span><i class="fas fa-plug"></i> REST API</span>
+            <span><i class="fas fa-database"></i> MySQL</span>
+            <span><i class="fas fa-database"></i> Spring security</span>
+
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/ArtiSase/Ecommerce-App" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">
+              <i class="fas fa-rocket"></i> Live Demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3: Portfolio Website -->
+        <div class="project-card glass-card reveal" data-delay="200">
+          <div class="project-top">
+            <div class="project-icon port-icon">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Live Demo"
+                title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">
+            A personal developer portfolio website with dark/light mode, smooth scroll
+            animations, typing effects, and glassmorphism UI design. Fully responsive
+            across mobile, tablet, and desktop viewports.
+          </p>
+          <div class="project-stack">
+            <span><i class="fab fa-html5"></i> HTML</span>
+            <span><i class="fab fa-css3-alt"></i> CSS</span>
+            <span><i class="fab fa-js"></i> JavaScript</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">
+              <i class="fas fa-rocket"></i> Live Demo
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal" data-delay="0">
+          <h3 class="contact-subtitle">Let's build something amazing together!</h3>
+          <p class="contact-text">
+            I'm currently open to new opportunities — whether it's a full-time role,
+            freelance project, or just a friendly tech chat. My inbox is always open!
+          </p>
+
+          <div class="contact-cards">
+            <a href="tel:+91XXXXXXXXXX" class="contact-card glass-card" id="contact-phone">
+              <div class="contact-card-icon phone-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-card-info">
+                <span>Phone</span>
+                <strong>+91 8446153674</strong>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+            <a href="mailto:sasearti32@gmail.com" class="contact-card glass-card" id="contact-email">
+              <div class="contact-card-icon email-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-card-info">
+                <span>Email</span>
+                <strong>sasearti32@gmail.com</strong>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-card glass-card"
+              id="contact-github">
+              <div class="contact-card-icon github-icon">
+                <i class="fab fa-github"></i>
+              </div>
+              <div class="contact-card-info">
+                <span>GitHub</span>
+                <strong>https://github.com/ArtiSase</strong>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-card glass-card"
+              id="contact-linkedin">
+              <div class="contact-card-icon linkedin-icon">
+                <i class="fab fa-linkedin-in"></i>
+              </div>
+              <div class="contact-card-info">
+                <span>LinkedIn</span>
+                <strong>https://www.linkedin.com/in/arti-sase/</strong>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+            <div class="contact-card glass-card" id="contact-location">
+              <div class="contact-card-icon location-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-card-info">
+                <span>Location</span>
+                <strong>Pune, India</strong>
+              </div>
+              <i class="fas fa-globe contact-arrow"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal" data-delay="200">
+          <form class="contact-form glass-card" id="contact-form" novalidate>
+            <h3>Send Me a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <div class="input-wrap">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="contact-name" name="name" placeholder="Your Name" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-email-input">Email</label>
+                <div class="input-wrap">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="contact-email-input" name="email" placeholder="your@email.com" required />
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <div class="input-wrap">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="contact-subject" name="subject" placeholder="Project / Collaboration / Hiring"
+                  required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-comment-dots"></i>
+                <textarea id="contact-message" name="message" placeholder="Tell me about your project or opportunity..."
+                  rows="5" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Arti<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Java Full Stack Developer building scalable solutions with passion and precision.</p>
+        <div class="footer-social">
+          <a href="https://github.com/ArtiSase" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+              class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/arti-sase/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+              class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:sasearti32@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+918446153674" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+          <li><a href="#education"><i class="fas fa-chevron-right"></i> Education</a></li>
+          <li><a href="#skills"><i class="fas fa-chevron-right"></i> Skills</a></li>
+          <li><a href="#experience"><i class="fas fa-chevron-right"></i> Experience</a></li>
+          <li><a href="#projects"><i class="fas fa-chevron-right"></i> Projects</a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-tech">
+        <h4>Tech Stack</h4>
+        <div class="footer-tech-badges">
+          <span><i class="fab fa-java"></i> Java</span>
+          <span><i class="fas fa-leaf"></i> Spring Boot</span>
+          <span><i class="fas fa-plug"></i> REST API</span>
+          <span><i class="fas fa-database"></i> MySQL</span>
+          <span><i class="fab fa-react"></i> React</span>
+          <span><i class="fab fa-git-alt"></i> Git</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 <span class="accent">Arti</span>. All rights reserved.</p>
+      <p>Built with <i class="fas fa-heart accent"></i> and lots of <i class="fab fa-java accent"></i></p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
